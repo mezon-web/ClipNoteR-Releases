@@ -1,0 +1,12 @@
+*.exe
+*.zip
+*.log
+*.pdb
+*.user
+UserData/
+QA/
+dist/
+bin/
+obj/
+.env*
+Thumbs.db
