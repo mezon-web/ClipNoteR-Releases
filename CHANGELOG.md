@@ -1,6 +1,6 @@
 # ClipNoteR 変更履歴
 
-## [v0.6.0](https://github.com/mezon-web/ClipNoteR-Releases/releases/tag/v0.6.0)　2026-12-30
+## [v0.6.0](https://github.com/mezon-web/ClipNoteR-Releases/releases/tag/v0.6.0)
 
 - Ctrl + Alt + V で、コピーした画像や文章から付箋を作れるようになりました。
 - 画像に矩形・直線・矢印・自由線・蛍光ペンで書き込めます。メモと描画を入れたまま画像をコピーしたり、PNG で保存したりできます。
@@ -11,7 +11,7 @@
 - アプリ内の操作早見表と、画面例を使ったオフラインの使い方ガイドを追加しました。
 - インストーラー版でサインイン時の自動起動を選べます。その際に付箋を表示するかどうかも設定できます。
 
-## [v0.5.2](https://github.com/mezon-web/ClipNoteR-Releases/releases/tag/v0.5.2)　2026-12-30
+## [v0.5.2](https://github.com/mezon-web/ClipNoteR-Releases/releases/tag/v0.5.2)
 
 初回公開版。Windows x64 向けにインストーラー版とポータブル版を用意しました。
 
